@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Warung Rasa Bali — Cita Rasa Asli Pulau Dewata</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700&family=Cinzel+Decorative:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== STICKY CTA ===== -->
+  <a href="https://wa.me/628123456789" target="_blank" class="sticky-cta" id="stickyCta">
+    <span class="sticky-cta__icon">🛒</span>
+    <span>Pesan Sekarang</span>
+  </a>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar__container">
+      <a href="#home" class="navbar__logo">
+        <span class="navbar__logo-ornament">✦</span>
+        <span class="navbar__logo-text">Warung Rasa Bali</span>
+        <span class="navbar__logo-ornament">✦</span>
+      </a>
+      <button class="navbar__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="navbar__menu" id="navMenu">
+        <li><a href="#home" class="navbar__link active">Home</a></li>
+        <li><a href="#menu" class="navbar__link">Menu</a></li>
+        <li><a href="#tentang" class="navbar__link">Tentang Kami</a></li>
+        <li><a href="#galeri" class="navbar__link">Galeri</a></li>
+        <li><a href="#kontak" class="navbar__link">Kontak</a></li>
+        <li>
+          <a href="#menu" class="navbar__cta btn btn--gold">Pesan Sekarang</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero__bg-overlay"></div>
+    <div class="hero__ornament hero__ornament--tl"></div>
+    <div class="hero__ornament hero__ornament--br"></div>
+    <img
+      src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600&q=80"
+      alt="Makanan Bali"
+      class="hero__img"
+    />
+    <div class="hero__content reveal">
+      <p class="hero__eyebrow">✦ Warung Tradisional Bali ✦</p>
+      <h1 class="hero__title">Nikmati Cita Rasa<br /><em>Asli Bali</em></h1>
+      <p class="hero__sub">
+        Setiap hidangan kami lahir dari resep turun-temurun,<br />
+        kaya rempah pilihan dan jiwa Pulau Dewata.
+      </p>
+      <div class="hero__actions">
+        <a href="#menu" class="btn btn--gold">Lihat Menu</a>
+        <a href="#tentang" class="btn btn--outline">Tentang Kami</a>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Gulir ke bawah</span>
+      <div class="hero__scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===== ORNAMENT DIVIDER ===== -->
+  <div class="divider">
+    <div class="divider__line"></div>
+    <div class="divider__center">
+      <svg viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg" class="divider__svg">
+        <path d="M5,20 Q30,5 60,20 Q90,35 115,20" fill="none" stroke="#d4af37" stroke-width="1.5"/>
+        <path d="M5,20 Q30,35 60,20 Q90,5 115,20" fill="none" stroke="#d4af37" stroke-width="1.5"/>
+        <circle cx="60" cy="20" r="5" fill="#d4af37"/>
+        <circle cx="5" cy="20" r="3" fill="#7f1d1d"/>
+        <circle cx="115" cy="20" r="3" fill="#7f1d1d"/>
+      </svg>
+    </div>
+    <div class="divider__line"></div>
+  </div>
+
+  <!-- ===== TENTANG KAMI ===== -->
+  <section class="tentang" id="tentang">
+    <div class="container">
+      <div class="tentang__grid">
+        <div class="tentang__images reveal">
+          <div class="tentang__frame">
+            <img
+              src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80"
+              alt="Suasana Warung"
+              class="tentang__img tentang__img--main"
+            />
+          </div>
+          <div class="tentang__frame tentang__frame--small">
+            <img
+              src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&q=80"
+              alt="Hidangan Bali"
+              class="tentang__img"
+            />
+          </div>
+          <div class="tentang__badge">
+            <span class="tentang__badge-year">Sejak</span>
+            <span class="tentang__badge-num">1987</span>
+          </div>
+        </div>
+        <div class="tentang__copy reveal">
+          <p class="section-eyebrow">✦ Tentang Kami ✦</p>
+          <h2 class="section-title">Warung yang Lahir<br />dari Dapur Leluhur</h2>
+          <div class="tentang__ornament-line"></div>
+          <p class="tentang__body">
+            Warung Rasa Bali berdiri sejak tahun 1987, bermula dari dapur kecil
+            di Ubud yang diwariskan oleh Ibu Ketut Sari kepada anak cucunya.
+            Setiap bumbu diulek tangan, setiap hidangan dimasak dengan cinta dan
+            rasa hormat pada tradisi.
+          </p>
+          <p class="tentang__body">
+            Kami meyakini bahwa makanan bukan sekadar pangan — melainkan jembatan
+            budaya yang menghubungkan generasi. Di sini, aroma base genep menyambut
+            Anda seperti pelukan hangat kampung halaman.
+          </p>
+          <ul class="tentang__values">
+            <li>🌿 Bahan segar lokal setiap hari</li>
+            <li>🔥 Dimasak dengan kayu bakar tradisional</li>
+            <li>🏺 Resep autentik tanpa penyedap kimia</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ORNAMENT DIVIDER ===== -->
+  <div class="divider divider--dark">
+    <div class="divider__line"></div>
+    <div class="divider__center">
+      <svg viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg" class="divider__svg">
+        <path d="M5,20 Q30,5 60,20 Q90,35 115,20" fill="none" stroke="#d4af37" stroke-width="1.5"/>
+        <path d="M5,20 Q30,35 60,20 Q90,5 115,20" fill="none" stroke="#d4af37" stroke-width="1.5"/>
+        <circle cx="60" cy="20" r="5" fill="#d4af37"/>
+        <circle cx="5" cy="20" r="3" fill="#fef3c7"/>
+        <circle cx="115" cy="20" r="3" fill="#fef3c7"/>
+      </svg>
+    </div>
+    <div class="divider__line"></div>
+  </div>
+
+  <!-- ===== MENU ===== -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <p class="section-eyebrow">✦ Pilihan Hidangan ✦</p>
+      <h2 class="section-title section-title--light">Buku Menu Kami</h2>
+      <p class="menu-section__sub">Semua hidangan dimasak segar setiap hari dengan rempah asli Bali</p>
+
+      <!-- Filter Tabs -->
+      <div class="menu-tabs" id="menuTabs">
+        <button class="menu-tab active" data-cat="semua">Semua</button>
+        <button class="menu-tab" data-cat="makanan-utama">Makanan Utama</button>
+        <button class="menu-tab" data-cat="lauk">Lauk Tradisional</button>
+        <button class="menu-tab" data-cat="minuman">Minuman</button>
+      </div>
+
+      <!-- Menu Book -->
+      <div class="menu-book">
+        <!-- Makanan Utama -->
+        <div class="menu-category" data-cat="makanan-utama">
+          <div class="menu-category__header">
+            <div class="menu-cat-ornament">❧</div>
+            <h3 class="menu-category__title">Makanan Utama</h3>
+            <div class="menu-cat-ornament">❧</div>
+          </div>
+          <div class="menu-items">
+            <article class="menu-item reveal" data-cat="makanan-utama">
+              <div class="menu-item__img-wrap">
+                <img src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=400&q=80" alt="Nasi Campur Bali" class="menu-item__img" />
+              </div>
+              <div class="menu-item__info">
+                <div class="menu-item__top">
+                  <h4 class="menu-item__name">Nasi Campur Bali</h4>
+                  <span class="menu-item__price">Rp 25.000</span>
+                </div>
+                <div class="menu-item__dots"></div>
+                <p class="menu-item__desc">Nasi putih dengan aneka lauk khas Bali: sate lilit, lawar, ayam suwir, tempe, dan sambal matah pedas.</p>
+                <span class="menu-item__badge">⭐ Terlaris</span>
+              </div>
+            </article>
+            <article class="menu-item reveal" data-cat="makanan-utama">
+              <div class="menu-item__img-wrap">
+                <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=400&q=80" alt="Ayam Betutu" class="menu-item__img" />
+              </div>
+              <div class="menu-item__info">
+                <div class="menu-item__top">
+                  <h4 class="menu-item__name">Ayam Betutu</h4>
+                  <span class="menu-item__price">Rp 35.000</span>
+                </div>
+                <div class="menu-item__dots"></div>
+                <p class="menu-item__desc">Ayam utuh dibumbui base genep lengkap, dibungkus daun pisang lalu dipanggang perlahan hingga sempurna.</p>
+                <span class="menu-item__badge menu-item__badge--special">👑 Spesial</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu-divider">
+          <svg viewBox="0 0 300 20" xmlns="http://www.w3.org/2000/svg">
+            <line x1="0" y1="10" x2="120" y2="10" stroke="#d4af37" stroke-width="1" stroke-dasharray="4,4"/>
+            <text x="150" y="15" text-anchor="middle" fill="#d4af37" font-size="16">✦</text>
+            <line x1="180" y1="10" x2="300" y2="10" stroke="#d4af37" stroke-width="1" stroke-dasharray="4,4"/>
+          </svg>
+        </div>
+
+        <!-- Lauk Tradisional -->
+        <div class="menu-category" data-cat="lauk">
+          <div class="menu-category__header">
+            <div class="menu-cat-ornament">❧</div>
+            <h3 class="menu-category__title">Lauk Tradisional</h3>
+            <div class="menu-cat-ornament">❧</div>
+          </div>
+          <div class="menu-items">
+            <article class="menu-item reveal" data-cat="lauk">
+              <div class="menu-item__img-wrap">
+                <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400&q=80" alt="Sate Lilit" class="menu-item__img" />
+              </div>
+              <div class="menu-item__info">
+                <div class="menu-item__top">
+                  <h4 class="menu-item__name">Sate Lilit</h4>
+                  <span class="menu-item__price">Rp 20.000</span>
+                </div>
+                <div class="menu-item__dots"></div>
+                <p class="menu-item__desc">Sate khas Bali dari daging ikan tenggiri giling yang dililitkan pada batang serai, dipanggang dengan api arang.</p>
+              </div>
+            </article>
+            <article class="menu-item reveal" data-cat="lauk">
+              <div class="menu-item__img-wrap">
+                <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&q=80" alt="Lawar Bali" class="menu-item__img" />
+              </div>
+              <div class="menu-item__info">
+                <div class="menu-item__top">
+                  <h4 class="menu-item__name">Lawar Bali</h4>
+                  <span class="menu-item__price">Rp 18.000</span>
+                </div>
+                <div class="menu-item__dots"></div>
+                <p class="menu-item__desc">Campuran sayuran cincang, kelapa parut berbumbu, dan daging cincang yang kaya rasa dan aroma.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu-divider">
+          <svg viewBox="0 0 300 20" xmlns="http://www.w3.org/2000/svg">
+            <line x1="0" y1="10" x2="120" y2="10" stroke="#d4af37" stroke-width="1" stroke-dasharray="4,4"/>
+            <text x="150" y="15" text-anchor="middle" fill="#d4af37" font-size="16">✦</text>
+            <line x1="180" y1="10" x2="300" y2="10" stroke="#d4af37" stroke-width="1" stroke-dasharray="4,4"/>
+          </svg>
+        </div>
+
+        <!-- Minuman -->
+        <div class="menu-category" data-cat="minuman">
+          <div class="menu-category__header">
+            <div class="menu-cat-ornament">❧</div>
+            <h3 class="menu-category__title">Minuman</h3>
+            <div class="menu-cat-ornament">❧</div>
+          </div>
+          <div class="menu-items">
+            <article class="menu-item reveal" data-cat="minuman">
+              <div class="menu-item__img-wrap">
+                <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400&q=80" alt="Es Daluman" class="menu-item__img" />
+              </div>
+              <div class="menu-item__info">
+                <div class="menu-item__top">
+                  <h4 class="menu-item__name">Es Daluman</h4>
+                  <span class="menu-item__price">Rp 10.000</span>
+                </div>
+                <div class="menu-item__dots"></div>
+                <p class="menu-item__desc">Minuman segar khas Bali dari daun cincau hijau, santan, dan gula merah — menyegarkan di terik hari.</p>
+              </div>
+            </article>
+            <article class="menu-item reveal" data-cat="minuman">
+              <div class="menu-item__img-wrap">
+                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80" alt="Teh Hangat" class="menu-item__img" />
+              </div>
+              <div class="menu-item__info">
+                <div class="menu-item__top">
+                  <h4 class="menu-item__name">Teh Hangat</h4>
+                  <span class="menu-item__price">Rp 5.000</span>
+                </div>
+                <div class="menu-item__dots"></div>
+                <p class="menu-item__desc">Teh lokal Bali yang diseduh hangat, cocok menemani santap siang maupun sore di warung.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div><!-- end menu-book -->
+    </div>
+  </section>
+
+  <!-- ===== ORNAMENT DIVIDER ===== -->
+  <div class="divider">
+    <div class="divider__line"></div>
+    <div class="divider__center">
+      <svg viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg" class="divider__svg">
+        <path d="M5,20 Q30,5 60,20 Q90,35 115,20" fill="none" stroke="#d4af37" stroke-width="1.5"/>
+        <path d="M5,20 Q30,35 60,20 Q90,5 115,20" fill="none" stroke="#d4af37" stroke-width="1.5"/>
+        <circle cx="60" cy="20" r="5" fill="#d4af37"/>
+        <circle cx="5" cy="20" r="3" fill="#7f1d1d"/>
+        <circle cx="115" cy="20" r="3" fill="#7f1d1d"/>
+      </svg>
+    </div>
+    <div class="divider__line"></div>
+  </div>
+
+  <!-- ===== GALERI ===== -->
+  <section class="galeri" id="galeri">
+    <div class="container">
+      <p class="section-eyebrow">✦ Galeri ✦</p>
+      <h2 class="section-title">Sekilas Warung Kami</h2>
+      <div class="galeri__grid">
+        <div class="galeri__item galeri__item--wide reveal">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Suasana warung" />
+          <div class="galeri__overlay"><span>Suasana Warung</span></div>
+        </div>
+        <div class="galeri__item reveal">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&q=80" alt="Hidangan segar" />
+          <div class="galeri__overlay"><span>Hidangan Segar</span></div>
+        </div>
+        <div class="galeri__item reveal">
+          <img src="https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=400&q=80" alt="Rempah pilihan" />
+          <div class="galeri__overlay"><span>Rempah Pilihan</span></div>
+        </div>
+        <div class="galeri__item reveal">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400&q=80" alt="Makanan khas" />
+          <div class="galeri__overlay"><span>Makanan Khas</span></div>
+        </div>
+        <div class="galeri__item reveal">
+          <img src="https://images.unsplash.com/photo-1498579150354-977475b7ea0b?w=400&q=80" alt="Tradisi memasak" />
+          <div class="galeri__overlay"><span>Tradisi Memasak</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONI ===== -->
+  <section class="testimoni" id="testimoni">
+    <div class="testimoni__bg-pattern"></div>
+    <div class="container">
+      <p class="section-eyebrow">✦ Suara Pelanggan ✦</p>
+      <h2 class="section-title section-title--light">Mereka Bicara, Kami Bersyukur</h2>
+      <div class="testi-track-wrap">
+        <div class="testi-track" id="testiTrack">
+          <div class="testi-card">
+            <div class="testi-quote">"</div>
+            <p class="testi-text">Ayam Betutu-nya beneran bikin saya kangen Bali. Bumbunya meresap sempurna, rasanya persis seperti masakan Ibu di kampung!</p>
+            <div class="testi-author">
+              <div class="testi-avatar">MA</div>
+              <div>
+                <strong>Made Arya</strong>
+                <span>Denpasar</span>
+              </div>
+              <div class="testi-stars">★★★★★</div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-quote">"</div>
+            <p class="testi-text">Suasananya beneran terasa seperti warung kampung. Sate Lilit-nya enak banget, dan harganya sangat terjangkau. Pasti balik lagi!</p>
+            <div class="testi-author">
+              <div class="testi-avatar">NW</div>
+              <div>
+                <strong>Ni Wayan Sari</strong>
+                <span>Ubud</span>
+              </div>
+              <div class="testi-stars">★★★★★</div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-quote">"</div>
+            <p class="testi-text">Es Daluman-nya seger banget buat ngadepin panas Bali. Nasi Campur-nya juga komplit dan otentik. Warung favorit saya sekarang.</p>
+            <div class="testi-author">
+              <div class="testi-avatar">BP</div>
+              <div>
+                <strong>Budi Pratama</strong>
+                <span>Jakarta</span>
+              </div>
+              <div class="testi-stars">★★★★★</div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-quote">"</div>
+            <p class="testi-text">Lawar Bali-nya top markotop! Jarang-jarang ketemu lawar yang bumbu-nya se-bold ini. Benar-benar resep turun-temurun yang terjaga.</p>
+            <div class="testi-author">
+              <div class="testi-avatar">KD</div>
+              <div>
+                <strong>Ketut Darma</strong>
+                <span>Gianyar</span>
+              </div>
+              <div class="testi-stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-dots" id="testiDots">
+        <button class="testi-dot active" data-idx="0"></button>
+        <button class="testi-dot" data-idx="1"></button>
+        <button class="testi-dot" data-idx="2"></button>
+        <button class="testi-dot" data-idx="3"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== KONTAK ===== -->
+  <section class="kontak" id="kontak">
+    <div class="container">
+      <p class="section-eyebrow">✦ Hubungi Kami ✦</p>
+      <h2 class="section-title">Temukan Kami</h2>
+      <div class="kontak__grid">
+        <div class="kontak__info reveal">
+          <div class="kontak__card">
+            <div class="kontak__item">
+              <span class="kontak__icon">📍</span>
+              <div>
+                <strong>Alamat</strong>
+                <p>Jl. Raya Ubud No. 88, Ubud, Gianyar, Bali 80571</p>
+              </div>
+            </div>
+            <div class="kontak__item">
+              <span class="kontak__icon">📞</span>
+              <div>
+                <strong>Telepon / WhatsApp</strong>
+                <p><a href="https://wa.me/628123456789">+62 812-3456-789</a></p>
+              </div>
+            </div>
+            <div class="kontak__item">
+              <span class="kontak__icon">🕐</span>
+              <div>
+                <strong>Jam Buka</strong>
+                <p>Setiap hari: 08.00 — 21.00 WITA</p>
+              </div>
+            </div>
+            <div class="kontak__item">
+              <span class="kontak__icon">📧</span>
+              <div>
+                <strong>Email</strong>
+                <p><a href="mailto:info@warungrasobali.id">info@warungrasobali.id</a></p>
+              </div>
+            </div>
+            <a href="https://wa.me/628123456789" target="_blank" class="btn btn--gold kontak__wa">
+              💬 Chat WhatsApp
+            </a>
+          </div>
+        </div>
+        <div class="kontak__map reveal">
+          <div class="map-placeholder">
+            <div class="map-placeholder__inner">
+              <span class="map-placeholder__icon">🗺️</span>
+              <p>Warung Rasa Bali</p>
+              <small>Jl. Raya Ubud No. 88, Ubud, Bali</small>
+              <a
+                href="https://maps.google.com/?q=Ubud+Bali"
+                target="_blank"
+                class="btn btn--outline btn--sm"
+              >Buka di Google Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer__ornament-top">
+      <svg viewBox="0 0 800 40" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,0 Q100,40 200,20 Q300,0 400,20 Q500,40 600,20 Q700,0 800,20 L800,0 Z" fill="#5b3a29"/>
+      </svg>
+    </div>
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <p class="footer__logo">✦ Warung Rasa Bali ✦</p>
+          <p class="footer__tagline">Cita Rasa Asli Pulau Dewata</p>
+          <p class="footer__copy-text">Menjaga tradisi kuliner Bali sejak 1987 dengan sepenuh hati dan cinta.</p>
+        </div>
+        <div class="footer__links">
+          <strong>Navigasi</strong>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#galeri">Galeri</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <strong>Menu Populer</strong>
+          <ul>
+            <li><a href="#menu">Nasi Campur Bali</a></li>
+            <li><a href="#menu">Ayam Betutu</a></li>
+            <li><a href="#menu">Sate Lilit</a></li>
+            <li><a href="#menu">Lawar Bali</a></li>
+            <li><a href="#menu">Es Daluman</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div class="footer__divider-ornament">✦ ✦ ✦</div>
+        <p>© 2024 Warung Rasa Bali. Dibuat dengan ❤️ dan rempah khas Bali.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
